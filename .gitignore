@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+data/vocab.json
+*.pt
+*.ckpt
+.ipynb_checkpoints/
