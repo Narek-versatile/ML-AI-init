@@ -5,3 +5,4 @@ data/vocab.json
 *.pt
 *.ckpt
 .ipynb_checkpoints/
+.session/
